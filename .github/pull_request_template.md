@@ -49,4 +49,4 @@ _We encourage keeping test coverage at 80% or above._
 
 ## Community Support
 
-- [ ] ⭐ I’ve starred the [Unsiloed Chunker repo](https://github.com/Unsiloed-AI/Unsiloed-chunker)
+- [ ] ⭐ I’ve starred the [Unsiloed Chunker repo](https://github.com/aybanda/Unsiloed)
